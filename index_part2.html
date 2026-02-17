@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<!-- Document type is html -->
+
+<html lang="en">
+<!-- stating that our html document is in english -->
+
+<head> <!-- head is not visible to the user and contains all the meta data -->
+
+    <title>About New York City</title> <!-- title sets the title of the webpage -->
+
+    <meta charset="UTF-8"> <!-- meta for charset it is just the character set used for english lettering  -->
+    <!-- ^^ this includes emojis --> 
+
+    <meta name="Liz" content="NYC"> <!-- my info -->
+
+    <link rel="stylesheet" href="styles.css"> <!-- add css later -->
+    
+
+    <style> /* allows us to write CSS directly in the HTML file */
+        body {
+            font-family: 'Times New Roman', Times, serif, sans-serif;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 50%;
+        }
+
+        th, td {
+            border: 1px solid rgb(0, 0, 0);
+            padding: 8px;
+        }
+
+        img {
+            width: 600px;
+            height:400px;
+        }
+        
+        .city-header {
+            text-align: center;
+        }
+
+        .abouttext {
+            color: red;
+        }
+
+        .sportstext {
+            color: blue;
+    
+        }
+
+        .wealthylist:hover {
+                color: green;
+
+        }
+    </style>
+
+    <script>
+        // <script> allows us to write JavaScript
+        console.log("Welcome to my New York City webpage!");
+        //
+    </script>
+
+</head>
+
+<body> <!-- what is visible to the user -->
+
+    <h1>New York City</h1>
+    <hr>
+
+    <p>New York City popularly called the City that never sleeps is located at the 
+        southern tip of the State of New York, the city is the center of the 
+        New York metropolitan area, the largest metropolitan area in the world by urban area.</p>
+
+        <h2 class="abouttext"> About:</h2>
+        <h3>Weather</h3>
+        <p>In New York City, the summers are warm and humid, the winters are very 
+        cold and windy, and it is wet and partly cloudy year round. 
+        </p>
+
+        <h3 class="sportstext"> Sports</h3>
+    <ul>  <!-- unordered list -->
+        <li>Knicks</li>  
+        <li>Nets</li>
+        <li>Yankees</li>
+        <li>Mets</li>
+        <li>Giants</li>
+        <li>Jets</li>
+        <li>Rangers</li>
+        <li>Islanders</li>
+    </ul>
+
+    <h3>Top Ten Places To See in NYC</h3>
+
+    <table>
+        <thead>
+            <tr> 
+                <td class="city-header" colspan="3">  New York City, New York </td>
+            </tr>
+ <!-- heading for our table that is bolded -->
+            <tr> <!-- table row and the amount of theads that we have is the amount of columns-->
+                <th>Photo</th> <!-- headers for the columns -->
+                <th>Date</th> <!-- headers for the columns -->
+                <th>Description</th>
+            </tr>
+        </thead>
+
+
+        <tbody> <!-- table body which means the words are not bolded -->
+            <tr> 
+                <td> <img class="timessquarephoto" src="https://idsb.tmgrup.com.tr/ly/uploads/images/2024/04/09/thumbs/800x531/323101.jpg" alt="Times Square"></td>
+                <td>April 9, 2024</td>
+                <td>Times Square, Manhattan</td>
+            </tr>
+
+            <tr> 
+                <td><img class="themetphoto" src="https://cdn.sanity.io/images/cctd4ker/production/34c2372bcf75f2510dcb78e31b5413ee0759c105-3200x1800.jpg" alt="The Metropolitan Museum of Art"></td>
+                <td>January 22, 2026</td>
+                <td>The Metropolitan Museum of Art, Manhattan</td>
+            </tr>
+
+            <tr> 
+                <td><img class="centralparkphoto" src="https://lik.com/cdn/shop/products/Peter-Lik-Central-Park-Spirit-Framed-Recess-Moun_1800x.jpg?v=1670363959" alt="Central Park"></td>
+                <td>June 15, 2024</td>
+                <td>Central Park, Manhattan</td>
+            </tr>       
+                                
+            <tr> 
+                <td><img class="transitmuseumphoto" src="https://i.redd.it/a-few-weeks-ago-i-was-at-the-new-york-transit-museum-in-v0-t9u03ov3ybsd1.jpg?width=4000&format=pjpg&auto=webp&s=1de38c45c1bdf1a4111a3b58c081d7cd0f1c6812" alt="New York Transit Museum"></td>
+                <td>July 22, 2024</td>
+                <td>New York Transit Museum, Brooklyn</td>
+            </tr>
+
+            <tr> 
+                <td><img class="stmarksphoto" src="https://www.untappedcities.com/content/images/size/w1200/wp-content/uploads/2021/02/featured-st-1.-marks-place-street-untapped-new-york0-1.jpg" alt="St Marks Place, East Village"></td>
+                <td>August 10, 2024</td>
+                <td>St Marks Place, East Village</td>
+            </tr>
+
+            <tr> 
+                <td><img class="cityislandphoto" src="https://offloadmedia.feverup.com/secretnyc.co/wp-content/uploads/2023/03/25075532/CityIslandDiner.jpg" alt="City Island"></td>
+                <td>September 15, 2024</td>
+                <td>City Island, Bronx</td>
+            </tr>
+
+            <tr> 
+                <td><img class="yankeestadiumphoto" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Yankee_Stadium_overhead_2010.jpg/1280px-Yankee_Stadium_overhead_2010.jpg" alt="Yankee Stadium"></td>
+                <td>October 10, 2024</td>
+                <td>Yankee Stadium, Bronx</td>
+            </tr>
+
+            <tr> 
+                <td><img class="arthuravenuephoto" src="https://platform.ny.eater.com/wp-content/uploads/sites/6/chorus/uploads/chorus_asset/file/16335538/Arthur_Avenue_22.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400" alt="Arthur Avenue"></td>
+                <td>November 15, 2024</td>
+                <td>Arthur Avenue, Bronx</td>
+            </tr>
+
+            <tr> 
+                <td><img class="brooklynbridgephoto" src="https://www.nyctourism.com/_next/image/?url=https%3A%2F%2Fimages.ctfassets.net%2F1aemqu6a6t65%2F68nkexvLlGiTxvxFvzoELk%2F68ee51265baad76b8d7f5ae8cd99bf2c%2Fbrooklyn-bridge-sunset-julienne-schaer.jpg%3Ffm%3Dwebp%26w%3D1200%26q%3D75&w=3840&q=75" alt="Brooklyn Bridge"></td>
+                <td>June 1, 2024</td>
+                <td>Brooklyn Bridge, Brooklyn</td>
+            </tr>
+
+            <tr> 
+                <td><img class="carnegiehallphoto" src="https://www.fidelity-magazine.com/wp-content/uploads/2022/07/carnegie-hall-nyc-01.jpg" alt="Carnegie Hall"></td>
+                <td>December 15, 2024</td>
+                <td>Carnegie Hall, Manhattan</td>
+            </tr>
+        </tbody>
+
+    </table>
+
+    <h3>5 Wealthiest People</h3>
+    <ol class="wealthylist"> <!-- ordered list (numbered) -->
+        <li>Michael Bloomberg</li>
+        <li>Julia Koch & Family</li>
+        <li>Stephen Schwarzman</li>
+        <li>Jim Simmons</li>
+        <li>Rupert Murdoch & Family</li>
+
+    </ol>
+
+    <a href="https://www1.nyc.gov/">Click here to go to NYC.gov</a>
+
+</body>
+</html>
